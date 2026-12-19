@@ -1,0 +1,53 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-std=c11",
+      "-O2",
+      "-Iinclude",
+      "-c",
+      "-o",
+      "src/main.o",
+      "src/main.c"
+    ],
+    "directory": "/home/kenji/LinuxSyscall_tracer",
+    "file": "/home/kenji/LinuxSyscall_tracer/src/main.c",
+    "output": "/home/kenji/LinuxSyscall_tracer/src/main.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-std=c11",
+      "-O2",
+      "-Iinclude",
+      "-c",
+      "-o",
+      "functions/enum.o",
+      "functions/enum.c"
+    ],
+    "directory": "/home/kenji/LinuxSyscall_tracer",
+    "file": "/home/kenji/LinuxSyscall_tracer/functions/enum.c",
+    "output": "/home/kenji/LinuxSyscall_tracer/functions/enum.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-std=c11",
+      "-O2",
+      "-Iinclude",
+      "-c",
+      "-o",
+      "functions/traverse.o",
+      "functions/traverse.c"
+    ],
+    "directory": "/home/kenji/LinuxSyscall_tracer",
+    "file": "/home/kenji/LinuxSyscall_tracer/functions/traverse.c",
+    "output": "/home/kenji/LinuxSyscall_tracer/functions/traverse.o"
+  }
+]
